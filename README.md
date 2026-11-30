@@ -12,4 +12,3 @@ I got my first computer at age 5 and never really stopped tinkering. Most of my 
 
 Away from the keyboard, I still prefer the simple, offline things: a real paper book and a good conversation with friends.
 
-Contact: [hi@birth1mark.com](mailto:hi@birth1mark.com)
